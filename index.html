@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygon to Path with Full Curve Control</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./clip-path.js"></script>
+</head>
+<body>
+    <h1>Polygon to SVG Path with Full Curve Control</h1>
+    
+    <div class="main-container">
+        <div class="section">
+            <h2>Input</h2>
+            <label>Polygon Points (%):</label>
+            <textarea id="polygonInput">100% 0%, 100% 72.5%, 100% 81.75%, 49.2% 100%, 0% 81.75%, 0% 72.5%, 0% 0%</textarea>
+            
+            <label>Dimensions:</label>
+            <div class="dimension-inputs">
+                <div>
+                    <label style="margin-top: 0; font-size: 12px;">Width (px):</label>
+                    <input type="number" id="width" placeholder="auto">
+                </div>
+                <div>
+                    <label style="margin-top: 0; font-size: 12px;">Height (px):</label>
+                    <input type="number" id="height" placeholder="auto">
+                </div>
+            </div>
+            
+            <button onclick="convert()">Convert to Path</button>
+            
+            <div class="info">
+                Click L/A to toggle. For curves, edit all 5 arc parameters or drag on preview.
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Segments</h2>
+            <div class="segment-list" id="segmentList"></div>
+        </div>
+
+        <div class="section">
+            <h2>Preview & Points</h2>
+            <div class="preview-container">
+                <svg id="previewSvg" xmlns="http://www.w3.org/2000/svg">
+                    <path id="previewPath" fill="#565574" opacity="0.7" d=""></path>
+                    <g id="pointsGroup"></g>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <div class="section output-section">
+        <h2>Output</h2>
+        <label>CSS clip-path:</label>
+        <textarea id="cssOutput" readonly style="height: 60px;"></textarea>
+        <button class="copy-btn" onclick="copyCSS()">Copy CSS</button>
+        
+        <label style="margin-top: 15px;">SVG Path Data:</label>
+        <textarea id="pathOutput" readonly style="height: 60px;"></textarea>
+        <button class="copy-btn" onclick="copyPath()">Copy Path</button>
+    </div>
+
+</body>
+</html>

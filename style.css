@@ -1,0 +1,210 @@
+ body {
+            font-family: Arial, sans-serif;
+            max-width: 1600px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+        }
+        .main-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .section {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            width: 100%;
+        }
+        h2 {
+            margin-top: 0;
+            color: #565574;
+        }
+        textarea, input, select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 12px;
+            box-sizing: border-box;
+        }
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        button {
+            background: #565574;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+        button:hover {
+            background: #464556;
+        }
+        .preview-container {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 4px;
+            margin-top: 15px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 400px;
+        }
+        svg {
+            border: 2px solid #2196F3;
+            border-radius: 4px;
+            background: white;
+        }
+        .copy-btn {
+            background: #4CAF50;
+            padding: 8px 15px;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+        .copy-btn:hover {
+            background: #45a049;
+        }
+        .info {
+            background: #e3f2fd;
+            padding: 10px;
+            border-left: 4px solid #2196F3;
+            border-radius: 4px;
+            margin: 10px 0;
+            font-size: 13px;
+            color: #1565c0;
+        }
+        .segment-list {
+            max-height: 500px;
+            overflow-y: auto;
+            background: #f0f0f0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 10px;
+            margin-top: 15px;
+        }
+        .segment-item {
+            display: flex;
+            flex-direction: column;
+            padding: 10px;
+            margin: 5px 0;
+            background: white;
+            border-radius: 4px;
+            border-left: 4px solid #565574;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .segment-item:hover {
+            background: #e8e8ff;
+            transform: translateX(5px);
+        }
+        .segment-item.active {
+            background: #d4c5ff;
+            border-left-color: #ff6b6b;
+        }
+        .segment-header {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .segment-index {
+            background: #565574;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 3px;
+            font-size: 12px;
+            min-width: 60px;
+            text-align: center;
+        }
+        .segment-type {
+            background: white;
+            border: 2px solid #2196F3;
+            padding: 4px 10px;
+            border-radius: 3px;
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-weight: bold;
+        }
+        .segment-type:hover {
+            background: #f0f0f0;
+        }
+        .segment-type.curve {
+            border-color: #ff9800;
+            color: #ff9800;
+        }
+        .segment-coords {
+            font-size: 11px;
+            color: #666;
+            margin-left: auto;
+        }
+        .arc-controls {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 10px;
+        }
+        .arc-param {
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            gap: 8px;
+            align-items: center;
+            font-size: 12px;
+        }
+        .arc-param-label {
+            font-weight: bold;
+            color: #333;
+            text-align: right;
+        }
+        .arc-param input {
+            padding: 5px;
+            height: 28px;
+        }
+        circle {
+            cursor: grab;
+            transition: r 0.2s;
+        }
+        circle:hover {
+            r: 8;
+        }
+        text.point-label {
+            pointer-events: none;
+            font-weight: bold;
+            font-size: 14px;
+            fill: white;
+            text-anchor: middle;
+            dominant-baseline: middle;
+        }
+        .grid-section {
+            grid-column: 1 / -1;
+        }
+        .output-section {
+            grid-column: 1 / -1;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #333;
+        }
+        label:first-of-type {
+            margin-top: 0;
+        }
+        .dimension-inputs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 10px;
+        }
